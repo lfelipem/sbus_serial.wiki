@@ -1,6 +1,6 @@
 # Introduction
 This project is a fork from [Jenswilly](github.com/jenswilly). It implements a ROS node for parsing SBUS serial data for remote control with little modification from the original one, so it would work for SBUS2 also.
-Please refer to JensWilly's [WIKI](https://github.com/jenswilly/sbus_serial/wiki)for complete documentation.
+Please refer to JensWilly's [WIKI](https://github.com/jenswilly/sbus_serial/wiki) for complete documentation.
 
 
 # Tests setup
