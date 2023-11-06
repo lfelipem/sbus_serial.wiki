@@ -8,7 +8,7 @@ This project is tested in the following setup:
 
 # Eletric Schematic
 
-image
+
 ![sbus_futaba_receiver_schematics_Esquemático](https://github.com/lfelipem/sbus_serial/assets/6330360/7f5c0313-c2f4-46bc-9e75-f43d2bc93093)
 ![sbus_futaba_receiver_schematics_bb](https://github.com/lfelipem/sbus_serial/assets/6330360/e8bfc7d7-cb4e-4d38-9b30-bc3ad7a59b3c)
 
@@ -27,10 +27,13 @@ Echo **/sbus** topic
 
 Input: RC commands
 
-Output: **/sbus**
-`#!msg
-Header header`
+Output: **/sbus** topic contains messages of type Sbus with the following structure:
+`Header header`
+
 `int16[16] rawChannels`
+
 `int16[16] mappedChannels`
+
 `bool failsafe`
+
 `bool frame_lost`
