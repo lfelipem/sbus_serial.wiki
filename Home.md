@@ -1,3 +1,7 @@
+# Introduction
+This project is a fork from [Jenswilly](github.com/jenswilly). It implements a ROS node for parsing SBUS serial data for reomte control.
+
+
 # Tests setup
 This project is tested in the following setup:
 * Raspberry Pi 4
