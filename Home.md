@@ -8,8 +8,8 @@ This project is tested in the following setup:
 * Raspberry Pi 4
 * Linux Ubuntu 20.04
 * ROS Noetic
-* Futaba receiver model ???
-* Futaba controller model ???
+* Futaba R3006SB receiver
+* Futaba T6K controller
 
 # Eletric Schematic
 
